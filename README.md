@@ -8,7 +8,6 @@ The **Fearing Gorilla IK Rig** is a custom rig created for the Fearing Gorilla P
 
 The project focuses on providing an animation-ready character rig while keeping the original Fearing Gorilla appearance and mouth design.
 
-This is Version 1.1 of the rig.
 
 ## Features
 
