@@ -1,4 +1,4 @@
-# Fearing Gorilla IK Rig V1.1
+# Fearing Gorilla IK Rig
 
 A custom Gorilla-style character IK rig made in Blender, designed for posing, animation, and character movement.
 
@@ -26,7 +26,7 @@ This is Version 1.1 of the rig.
 
 ## Installation
 
-1. Download `FearingGorillaIKRigV1.1.blend`.
+1. Download `FearingGorillaIKRig.blend`.
 2. Open Blender.
 3. Open the downloaded `.blend` file.
 4. Select the character rig.
